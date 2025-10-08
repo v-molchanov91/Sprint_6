@@ -17,3 +17,6 @@ Thumbs.db
 # Настройки IDE/редакторов
 .vscode/
 .idea/
+
+# Allure results
+allure_results/
